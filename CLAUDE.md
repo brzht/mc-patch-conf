@@ -14,6 +14,8 @@ Read by the launcher (`mc-ue-patcher` `Models/GameConfig.cs`); older launchers i
 |---|---|---|---|
 | `ndiLaunchArguments` | v0.0.13 | shows the `BM / NDI` output toggle; NDI mode launches with this string instead of `launchArguments` | both DOTA2 entries, DOTA_V3 dev |
 | `callNdiToggle` | v0.0.18 | shows the CALL NDI checkbox (on by default); unticked adds `-mcndiclean=0`, which stops the game's branded NDI feed (CS_V3 call feed, DOTA2 `DOTA2_BRANDED`) | both CS_V3 and both DOTA2 entries (DOTA2 since 2026-10-13), DOTA_V3 dev |
+| `discipline` | v0.0.19 | `cs2` or `dota2`, told to the console; without it the launcher goes by the id (`dota*`, `cs*`) | the archive entries |
+| `archive` | v0.0.24 | `true` lists the game under ARCHIVE instead of DEV; such entries keep `"channel": "dev"` for older launchers | the seven UE 5.9 archive projects (`*_dev59`) |
 
 ## Publish
 
